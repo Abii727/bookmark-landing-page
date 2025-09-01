@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bookmark Manager</title>
+  <style>
+    /* Reset */
+    * {margin: 0; padding: 0; box-sizing: border-box;}
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background: #fff;
+      color: #333;
+    }
+
+    /* Navbar */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 10%;
+    }
+    header nav ul {
+      display: flex;
+      list-style: none;
+    }
+    header nav ul li {
+      margin: 0 15px;
+    }
+    header nav ul li a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+    }
+    .btn-login {
+      background: #f25f5c;
+      color: #fff;
+      padding: 10px 20px;
+      border-radius: 5px;
+      text-decoration: none;
+    }
+
+    /* Hero Section */
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 60px 10%;
+      flex-wrap: wrap;
+    }
+    .hero-text { max-width: 500px; }
+    .hero-text h1 { font-size: 2.5rem; margin-bottom: 20px; }
+    .hero-text p { margin-bottom: 20px; }
+    .btn {
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      margin-right: 10px;
+      cursor: pointer;
+    }
+    .btn-primary { background: #5368df; color: #fff; }
+    .btn-secondary { background: #f1f1f1; color: #333; }
+
+    /* Features */
+    .features { text-align: center; padding: 80px 10%; }
+    .features h2 { margin-bottom: 20px; }
+    .features p { max-width: 600px; margin: auto; color: #666; }
+
+    /* Extensions */
+    .extensions {
+      text-align: center;
+      padding: 80px 10%;
+    }
+    .extension-cards {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    .card {
+      background: #fff;
+      padding: 20px;
+      width: 250px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .card img { width: 60px; margin-bottom: 15px; }
+    .card button {
+      margin-top: 15px;
+      background: #5368df;
+      color: #fff;
+      border: none;
+      padding: 10px;
+      width: 100%;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    /* FAQ */
+    .faq {
+      padding: 80px 10%;
+      max-width: 700px;
+      margin: auto;
+    }
+    .faq h2 { text-align: center; margin-bottom: 20px; }
+    .accordion {
+      margin: 15px 0;
+      cursor: pointer;
+      padding: 15px;
+      border-bottom: 1px solid #ddd;
+      font-weight: 500;
+    }
+    .panel {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease;
+      padding: 0 15px;
+      color: #666;
+    }
+
+    /* Footer */
+    footer {
+      background: #242946;
+      color: #fff;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    footer input {
+      padding: 10px;
+      border: none;
+      border-radius: 5px;
+      margin-right: 10px;
+    }
+    footer button {
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      background: #f25f5c;
+      color: #fff;
+      cursor: pointer;
+    }
+
+    /* Responsive */
+    @media(max-width: 768px) {
+      .hero { flex-direction: column; text-align: center; }
+      .extension-cards { flex-direction: column; align-items: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <h2>BOOKMARK</h2>
+    <nav>
+      <ul>
+        <li><a href="#">Features</a></li>
+        <li><a href="#">Pricing</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#" class="btn-login">Login</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>A Simple Bookmark Manager</h1>
+      <p>A clean and simple interface to organize your favourite websites. Open a new browser tab and see your sites load instantly. Try it for free.</p>
+      <button class="btn btn-primary">Get it on Chrome</button>
+      <button class="btn btn-secondary">Get it on Firefox</button>
+    </div>
+    <img src="./images/illustration-hero.svg" alt="Hero Image">
+  </section>
+
+  <!-- Features -->
+  <section class="features">
+    <h2>Features</h2>
+    <p>Our aim is to make it quick and easy for you to access your favourite websites. Your bookmarks sync between your devices so you can access them on the go.</p>
+  </section>
+
+  <!-- Extensions -->
+  <section class="extensions">
+    <h2>Download the extension</h2>
+    <p>We've got more browsers in the pipeline. Please let us know if you've got a favourite you'd like us to prioritize.</p>
+    <div class="extension-cards">
+      <div class="card">
+        <img src="./images/illustration-features-tab-1.svg" alt="Chrome">
+        <h3>Add to Chrome</h3>
+        <p>Minimum version 62</p>
+        <button>Add & Install Extension</button>
+      </div>
+      <div class="card">
+        <img src="./images/illustration-features-tab-2.svg" alt="Firefox">
+        <h3>Add to Firefox</h3>
+        <p>Minimum version 55</p>
+        <button>Add & Install Extension</button>
+      </div>
+      <div class="card">
+        <img src="./images/illustration-features-tab-3.svg" alt="Opera">
+        <h3>Add to Opera</h3>
+        <p>Minimum version 46</p>
+        <button>Add & Install Extension</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq">
+    <h2>Frequently Asked Questions</h2>
+    <div class="accordion">What is Bookmark?</div>
+    <div class="panel"><p>Bookmark is a simple tool to save your favourite websites.</p></div>
+    <div class="accordion">How can I request a new browser?</div>
+    <div class="panel"><p>You can contact us via email and suggest a browser.</p></div>
+    <div class="accordion">Is there a mobile app?</div>
+    <div class="panel"><p>We are currently working on a mobile app. Stay tuned!</p></div>
+    <div class="accordion">What about other Chromium browsers?</div>
+    <div class="panel"><p>Other Chromium-based browsers will be supported soon.</p></div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <h3>35,000+ already joined</h3>
+    <p>Stay up-to-date with what we’re doing</p>
+    <input type="email" placeholder="Enter your email address">
+    <button>Contact Us</button>
+  </footer>
+
+  <script>
+    // FAQ Accordion
+    const acc = document.querySelectorAll(".accordion");
+    acc.forEach(item => {
+      item.addEventListener("click", () => {
+        item.classList.toggle("active");
+        let panel = item.nextElementSibling;
+        if (panel.style.maxHeight) {
+          panel.style.maxHeight = null;
+        } else {
+          panel.style.maxHeight = panel.scrollHeight + "px";
+        }
+      });
+    });
+  </script>
+</body>
+</html>
